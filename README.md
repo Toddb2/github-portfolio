@@ -6,13 +6,23 @@ A curated collection of academic and personal projects demonstrating applied exp
 
 ## About Me
 
-I’m a penultimate-year **MPhys Physics student at Heriot-Watt University** (graduating 2027), with a technical focus on **Quantum Communications**, **Numerical Modelling**, and **Systems Engineering**.
+I’m a final-year **MPhys Physics student at Heriot-Watt University** (graduating 2027), with a technical focus on **Quantum Communications**, **Numerical Modelling**, and **Systems Engineering**.
 
-My work blends experimental physics with high-level programming to build reliable, scalable, and insight-driven scientific tools. I’m currently seeking a **Summer 2026 internship** in an R&D-focused environment (physics, software, or interdisciplinary systems).
+My work blends experimental physics with high-level programming to build reliable, scalable, and insight-driven scientific tools. I’m currently looking for **PhD research positions in quantum technologies** starting in 2027.
 
 ---
 
 ## Featured Projects – Quantum Communications & Computational Physics
+
+### Optical Injection Locking QKD Transmitter
+**5th Year MPhys Research Project (in progress) — supervised by Dr Ross Donaldson**
+
+- **Objective:** Build a modulator-free QKD transmitter at 852 nm in which a gain-switched slave laser is injection-locked to a master laser, so the master's current steps encode phase for COW, DPS and phase-encoded BB84.
+- **Key Skills:** Laser characterisation, injection locking, instrument automation, time-tagged photon counting, QKD protocol analysis.
+- **Tools/Tech:** Python, lab instrumentation, time-tagging hardware
+- **Repo:** [5th-year-project--OIL](https://github.com/Toddb2/5th-year-project--OIL)
+
+---
 
 ### Quantum Key Distribution (QKD) with Atmospheric Modelling  
 **4th Year MPhys Research Project**
@@ -110,5 +120,5 @@ Foundational projects from earlier in my learning journey—demonstrating profic
 
 ---
 
-*Thank you for visiting! I’m always open to collaborations or internship opportunities related to quantum systems, scientific software, and applied physics.*
+*Thank you for visiting! I’m always open to collaborations or research opportunities related to quantum systems, scientific software, and applied physics.*
 
